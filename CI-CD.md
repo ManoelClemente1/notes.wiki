@@ -1,7 +1,7 @@
-# The Ideal CI/CD Pipeline
+# The Ideal CI/CD Pipeline (Code pipeline)
 1. Source (Code commit)
 >  Require x Reviewers
-2. Build (Code build / Jenkins)
+2. Build (Code build / *its like Jenkins)
 > Compile Source and Dependencies
 > Style Checkers
 > Run Unit tests
