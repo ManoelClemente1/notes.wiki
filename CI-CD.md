@@ -1,18 +1,19 @@
 # The Ideal CI/CD Pipeline
-1. Source
+1. Source (Code commit)
 >  Require x Reviewers
-2. Build
+2. Build (Code build / Jenkins)
 > Compile Source and Dependencies
 > Style Checkers
 > Run Unit tests
 > Check end Enforce Code Coverage 90% +
 > Create container image
-3. Test Environment
+3. Test Environment (Code Build )
 > Run integration tests (business logical)
 > Ui tests
-4. Prod Environment (1 box)
-> Monitor code in production to quickly detect errors
+4. Deploy (Code Deploy)
+5. Prod Environment (1 box)
+> Monitor code in production to quickly detect errors (X-Ray and cloud watch)
 > Rollback alarms to rollback based on errors, latency, key business metrics
 > Anomaly detection
 > Canary
-5. Prod Environment
+6. Prod Environment 
