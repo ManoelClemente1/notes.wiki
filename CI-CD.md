@@ -1,7 +1,13 @@
+Experiments power the engine of rapid innovation
+#Pillars of realizing modern applications
+1. Infra as a code
+2. Continuous integration
+3. Continous Deployment
+
 # The Ideal CI/CD Pipeline (Code pipeline)
 1. Source (Code commit)
 >  Require x Reviewers
-2. Build (Code build / *its like Jenkins)
+2. Build (Code build / *it like Jenkins)
 > Compile Source and Dependencies
 > Style Checkers
 > Run Unit tests
